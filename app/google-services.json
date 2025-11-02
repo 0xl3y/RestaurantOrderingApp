@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "409087512473",
+    "project_id": "bit603-a3",
+    "storage_bucket": "bit603-a3.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:409087512473:android:cd5b11c0f88a98ce39cd08",
+        "android_client_info": {
+          "package_name": "com.bit603.a3"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "409087512473-vu8c735jqr0patjb0t5l89vu1u7dm158.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCQ0zG2K2VYdRZpCXnI3lN9rSLNn1fBrE8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "409087512473-vu8c735jqr0patjb0t5l89vu1u7dm158.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
