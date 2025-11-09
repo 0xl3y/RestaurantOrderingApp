@@ -22,17 +22,37 @@ import java.util.List;
 
 @Dao
 public interface AppDao {
-    // MenuItem queries
+
+    // -----------------------------
+    // MENU ITEM QUERIES
+    // -----------------------------
+
+    /**
+     * Inserts one or more MenuItem records.
+     * If a conflict occurs (same primary key), the existing record is replaced.
+     */
     @Insert(onConflict = OnConflictStrategy.REPLACE)
     void insertMenuItem(MenuItem... items);
 
+    /**
+     * Retrieves all MenuItem records as LiveData for real-time UI updates.
+     */
     @Query("SELECT * FROM menu_items")
             LiveData<List<MenuItem>> getAllMenuItems();
 
-    // Order queries
+    // -----------------------------
+    // ORDER QUERIES
+    // -----------------------------
+
+    /**
+     * Inserts a new Order record into the database.
+     */
     @Insert
     void insertOrder(Order order);
 
+    /**
+     * Retrieves all orders from the local database as LiveData.
+     */
     @Query("SELECT * FROM orders")
     LiveData<List<Order>> getAllOrders();
 }

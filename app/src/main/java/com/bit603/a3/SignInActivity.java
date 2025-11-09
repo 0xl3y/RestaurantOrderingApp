@@ -75,11 +75,13 @@ public class SignInActivity extends AppCompatActivity {
         });
     }
 
+    // Launch Google Sign-In intent
     private void signInWithGoogle() {
         Intent signInIntent = googleSignInClient.getSignInIntent();
         signInLauncher.launch(signInIntent);
     }
 
+    // Handle Google Sign-In result using ActivityResultLauncher
     private final ActivityResultLauncher<Intent> signInLauncher =
             registerForActivityResult(new ActivityResultContracts.StartActivityForResult(), result -> {
                 if (result.getData() != null) {
@@ -94,6 +96,7 @@ public class SignInActivity extends AppCompatActivity {
                 }
             });
 
+    // Handle Google Sign-In result using ActivityResultLauncher
     private void firebaseAuthWithGoogle(GoogleSignInAccount account) {
         AuthCredential credential = GoogleAuthProvider.getCredential(account.getIdToken(), null);
         firebaseAuth.signInWithCredential(credential).addOnCompleteListener(this, task -> {
@@ -105,6 +108,7 @@ public class SignInActivity extends AppCompatActivity {
         });
     }
 
+    // Navigate to MainActivity, passing guest or signed-in state
     private void goToMain(boolean isGuest) {
         Intent intent = new Intent(SignInActivity.this, MainActivity.class);
         intent.putExtra("isGuest", isGuest);

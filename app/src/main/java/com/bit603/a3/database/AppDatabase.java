@@ -20,17 +20,27 @@ import androidx.room.RoomDatabase;
 
 @Database(entities = {MenuItem.class, Order.class}, version = 1)
 public abstract class AppDatabase extends RoomDatabase {
+
+    // Expose DAO to the rest of the app
     public abstract AppDao appDao();
 
+
+    // Singleton instance (ensures only one DB object exists)
     private static volatile AppDatabase INSTANCE;
 
+
+    /**
+     * Returns the singleton instance of the Room database.
+     * Uses double-checked locking for thread safety.
+     */
     public static AppDatabase getDatabase(final Context context) {
         if (INSTANCE == null) {
             synchronized (AppDatabase.class) {
                 if (INSTANCE == null) {
+                    // Create and initialize database
                     INSTANCE = Room.databaseBuilder(context.getApplicationContext(),
                                     AppDatabase.class, "restaurant_db")
-                            .fallbackToDestructiveMigration()
+                            .fallbackToDestructiveMigration()   // Resets DB if schema changes
                             .build();
                 }
             }

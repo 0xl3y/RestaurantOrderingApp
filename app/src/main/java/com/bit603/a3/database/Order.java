@@ -19,10 +19,13 @@ import androidx.room.PrimaryKey;
 @Entity (tableName = "orders")
 public class Order {
     @PrimaryKey(autoGenerate = true)
-    public int id;
+    public int id;  // Auto-generated order ID (local only)
 
-    public String menu_items;
+    public String menu_items;   // Comma-separated string of menu item IDs
 
+    /**
+     * Creates an Order object with a given list of menu item IDs.
+     */
     public Order(String menu_items) {
         this.menu_items = menu_items;
     }

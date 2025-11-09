@@ -21,12 +21,15 @@ import androidx.room.PrimaryKey;
 public class MenuItem {
     @PrimaryKey
     @NonNull
-    public String id;
+    public String id;   // Unique string identifier for menu item
 
-    public String name;
-    public String category;
-    public double cost;
+    public String name;     // Item name (e.g., "Cheeseburger")
+    public String category; // Category (e.g., "Main", "Side", "Drink")
+    public double cost;     // Price of item
 
+    /**
+     * Constructor used by Room to create MenuItem entities.
+     */
     public MenuItem(@NonNull String id, String name, String category, double cost) {
         this.id = id;
         this.name = name;

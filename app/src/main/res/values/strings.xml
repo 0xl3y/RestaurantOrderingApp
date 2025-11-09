@@ -1,3 +1,9 @@
 <resources>
-    <string name="app_name">RestaurantOrderingApp</string>
+    <string name="app_name">
+    RestaurantOrderingApp
+    </string>
+
+    <string name="default_web_client_id">
+    409087512473-vu8c735jqr0patjb0t5l89vu1u7dm158.apps.googleusercontent.com
+    </string>
 </resources>

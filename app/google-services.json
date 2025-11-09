@@ -14,7 +14,15 @@
       },
       "oauth_client": [
         {
-          "client_id": "409087512473-vu8c735jqr0patjb0t5l89vu1u7dm158.apps.googleusercontent.com",
+          "client_id": "409087512473-bgrd2ovj5lf2nu7c6qmv4fi3qk0uup9c.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.bit603.a3",
+            "certificate_hash": "b335c0797edfe3e9e823f15502b51ff54ea33683"
+          }
+        },
+        {
+          "client_id": "409087512473-23uobrli7ppuegornqv7fk1u10ur0ot0.apps.googleusercontent.com",
           "client_type": 3
         }
       ],
@@ -27,7 +35,7 @@
         "appinvite_service": {
           "other_platform_oauth_client": [
             {
-              "client_id": "409087512473-vu8c735jqr0patjb0t5l89vu1u7dm158.apps.googleusercontent.com",
+              "client_id": "409087512473-23uobrli7ppuegornqv7fk1u10ur0ot0.apps.googleusercontent.com",
               "client_type": 3
             }
           ]
